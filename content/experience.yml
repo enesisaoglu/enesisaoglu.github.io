@@ -13,6 +13,15 @@
     - Wrote the PLC code for an autonomous mobile robot and worked on its electronics and high-level software.
     - Synchronised LiDAR and motor encoders for real-time data acquisition used in autonomous navigation.
   stack: [KUKA, PLC, PROFINET, AMR, LiDAR, Encoders]
+  media:
+    - { type: video, src: /video/atlas-cell-1.mp4, poster: /img/atlas/poster-cell-1.jpg, w: 432, h: 768, caption: "A KUKA robot palletizing bottle packs in one of the cells." }
+    - { type: video, src: /video/atlas-cell-2.mp4, poster: /img/atlas/poster-cell-2.jpg, w: 432, h: 768, caption: "Robot picking packs from the infeed conveyor behind the safety fence." }
+    - { type: video, src: /video/atlas-cell-3.mp4, poster: /img/atlas/poster-cell-3.jpg, w: 432, h: 768, caption: "Full pallets leaving the cell on the pallet conveyor." }
+    - { type: video, src: /video/atlas-cell-4.mp4, poster: /img/atlas/poster-cell-4.jpg, w: 432, h: 768, caption: "An Atlas end-of-arm gripper picking boxes from the roller conveyor." }
+    - { type: video, src: /video/atlas-cell-5.mp4, poster: /img/atlas/poster-cell-5.jpg, w: 432, h: 768, caption: "Gripper and pallet station of another cell." }
+    - { type: image, src: /img/atlas/tia-network-1.jpg, w: 1600, h: 861, caption: "PROFINET network in TIA Portal: safety PLC, robot, HMI, distributed I/O and Festo valve terminals." }
+    - { type: image, src: /img/atlas/tia-network-2.jpg, w: 1125, h: 673, caption: "Two-PLC cell with Murrelektronik I/O modules on PROFINET." }
+    - { type: image, src: /img/atlas/cognex-inspection.jpg, w: 1600, h: 898, caption: "Cognex In-Sight job locating a part and checking its dimensions." }
 
 - role: Research Intern
   org: Technical University of Cartagena (UPCT)

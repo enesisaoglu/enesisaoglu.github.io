@@ -344,3 +344,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .media-item figcaption { color: var(--muted); font-size: .88rem; font-stretch: 94%; margin-top: .45rem; max-width: 0; min-width: 100%; }
 .media-strip::-webkit-scrollbar { height: 6px; }
 .media-strip::-webkit-scrollbar-thumb { background: #3a434a; border-radius: 3px; }
+
+.job .media-strip { grid-column: 1 / -1; grid-row: auto; }
+@media (max-width: 640px) { .job .media-strip { grid-row: 3; } }
